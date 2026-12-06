@@ -1,2 +1,2 @@
 # JS_learning
-Documenting of learning js 
+Documenting Whatever I learn about JS !!
