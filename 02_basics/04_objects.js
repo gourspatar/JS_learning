@@ -60,3 +60,36 @@ users[1].name
 // console.log(Object.entries(tinderUser)) // key value pair array ..
 
 console.log(tinderUser.hasOwnProperty('id')) // keys not values chhecking
+
+const course = {
+    courseName: "Js Mastery",
+    Price: "000",
+    Instructor: "Self"
+
+}
+
+// console.log(course.Instructor) 
+
+const {Instructor , Price} = course // const {what u wanna get} = from which obj you wanna get that
+
+// api response can be in an object or in array format 
+// they all are jason tho
+
+// console.log(Instructor)
+// console.log(Price)
+
+// {
+//     "name": "Gour",
+//     "courseName": "Js mastery",
+//     "price": "free"
+
+// }
+
+// Array ----
+[
+    {},
+    {}
+]
+
+// Our motive is to get the api respose .. no matter in Obj or Array 
+// So That we can perform operations with that .. s
