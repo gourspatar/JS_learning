@@ -29,4 +29,35 @@ function loginUserMessage(username = "Subho"){
 
 }
 
-console.log(loginUserMessage("Gour"))
+// console.log(loginUserMessage("Gour"))
+
+function calculateCartPrice(...num){  // Rest Operator is a used when you don't know the the count of numbers will be passed as prameters
+    return num
+}
+
+// console.log(calculateCartPrice(100 , 200 , 300))
+
+const user = {
+    userName: "Gour01",
+    Age: "19"
+}
+
+function handelObject(anyObject){
+    console.log(`My User-name is ${anyObject.userName} and my age is ${anyObject.Age}`)
+
+}
+
+handelObject({
+    userName: "Gour_10",
+    Age:"20"
+})
+// handelObject(user)
+
+const myNewArray = [500 , 1000 , 2000]
+
+function returnSecondValue(getArray){
+    return getArray[1]
+
+}
+
+console.log(returnSecondValue(myNewArray))
